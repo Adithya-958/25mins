@@ -1,4 +1,4 @@
-export default [
+export const PRODUCTS = [
         {
             "id": 1,
             "title": "iPhone 9",

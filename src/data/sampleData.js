@@ -1,0 +1,122 @@
+// Sample product data for each category
+
+export const SAMPLE_PRODUCTS = {
+  Medical: [
+    { id: 'm1', name: 'Paracetamol', price: 45, shopId: 'apollo' },
+    { id: 'm2', name: 'Aspirin', price: 55, shopId: 'apollo' },
+    { id: 'm3', name: 'Vitamin C', price: 150, shopId: 'apollo' },
+    { id: 'm4', name: 'Cough Syrup', price: 120, shopId: 'apollo' },
+  ],
+  Stationery: [
+    { id: 's1', name: 'Notebook (200 pages)', price: 80, shopId: 'stationary' },
+    { id: 's2', name: 'Pen (pack of 5)', price: 50, shopId: 'stationary' },
+    { id: 's3', name: 'Pencil (pack of 10)', price: 40, shopId: 'stationary' },
+    { id: 's4', name: 'Eraser', price: 15, shopId: 'stationary' },
+  ],
+  Oil: [
+    { id: 'o1', name: 'Sunflower Oil 1L', price: 180, shopId: 'oil' },
+    { id: 'o2', name: 'Mustard Oil 1L', price: 220, shopId: 'oil' },
+    { id: 'o3', name: 'Coconut Oil 500ml', price: 150, shopId: 'oil' },
+  ],
+  Flour: [
+    { id: 'f1', name: 'Wheat Flour 1kg', price: 60, shopId: 'flour' },
+    { id: 'f2', name: 'Rice Flour 1kg', price: 80, shopId: 'flour' },
+    { id: 'f3', name: 'Besan 500g', price: 40, shopId: 'flour' },
+  ],
+  Snacks: [
+    { id: 'sn1', name: 'Potato Chips 50g', price: 30, shopId: 'snacks' },
+    { id: 'sn2', name: 'Namkeen 200g', price: 50, shopId: 'snacks' },
+    { id: 'sn3', name: 'Chocolate Biscuits', price: 40, shopId: 'snacks' },
+  ],
+  Dairy: [
+    { id: 'd1', name: 'Milk 1L', price: 60, shopId: 'dairy' },
+    { id: 'd2', name: 'Curd 500g', price: 50, shopId: 'dairy' },
+    { id: 'd3', name: 'Butter 100g', price: 80, shopId: 'dairy' },
+    { id: 'd4', name: 'Paneer 200g', price: 120, shopId: 'dairy' },
+  ],
+  Electronics: [
+    { id: 'e1', name: 'USB Cable', price: 150, shopId: 'electronics' },
+    { id: 'e2', name: 'Phone Charger', price: 399, shopId: 'electronics' },
+    { id: 'e3', name: 'Earphones', price: 299, shopId: 'electronics' },
+  ],
+  Beverages: [
+    { id: 'b1', name: 'Tea 100g', price: 120, shopId: 'beverages' },
+    { id: 'b2', name: 'Coffee 100g', price: 200, shopId: 'beverages' },
+    { id: 'b3', name: 'Instant Coffee', price: 180, shopId: 'beverages' },
+  ],
+};
+
+export const SAMPLE_SHOPS = [
+  {
+    id: 'apollo',
+    name: 'Apollo Pharmacy',
+    category: 'Medical',
+    rating: 4.8,
+    latitude: 28.7035,
+    longitude: 77.105,
+    deliveryTime: '15-20 mins',
+  },
+  {
+    id: 'stationary',
+    name: 'Stationary Hub',
+    category: 'Stationery',
+    rating: 4.5,
+    latitude: 28.7045,
+    longitude: 77.11,
+    deliveryTime: '15-20 mins',
+  },
+  {
+    id: 'oil',
+    name: 'Oil Express',
+    category: 'Oil',
+    rating: 4.7,
+    latitude: 28.702,
+    longitude: 77.108,
+    deliveryTime: '15-20 mins',
+  },
+  {
+    id: 'flour',
+    name: 'Flour Mills',
+    category: 'Flour',
+    rating: 4.6,
+    latitude: 28.7015,
+    longitude: 77.112,
+    deliveryTime: '15-20 mins',
+  },
+  {
+    id: 'snacks',
+    name: 'Snack Zone',
+    category: 'Snacks',
+    rating: 4.9,
+    latitude: 28.704,
+    longitude: 77.115,
+    deliveryTime: '15-20 mins',
+  },
+  {
+    id: 'dairy',
+    name: 'Dairy Fresh',
+    category: 'Dairy',
+    rating: 4.8,
+    latitude: 28.701,
+    longitude: 77.105,
+    deliveryTime: '15-20 mins',
+  },
+  {
+    id: 'electronics',
+    name: 'Electronics World',
+    category: 'Electronics',
+    rating: 4.6,
+    latitude: 28.703,
+    longitude: 77.1,
+    deliveryTime: '15-20 mins',
+  },
+  {
+    id: 'beverages',
+    name: 'Beverage Bar',
+    category: 'Beverages',
+    rating: 4.7,
+    latitude: 28.7025,
+    longitude: 77.103,
+    deliveryTime: '15-20 mins',
+  },
+];

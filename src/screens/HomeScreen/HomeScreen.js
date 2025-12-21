@@ -2,7 +2,7 @@ import { View, Text, StyleSheet, TextInput, TouchableOpacity, Image, FlatList} f
 import React from 'react'
 import { MaterialCommunityIcons } from '@expo/vector-icons';
 import { Feather } from '@expo/vector-icons';
-import CarouselComponent from './components/CarouselComponent';
+import CarouselComponent from '../../components/CarouselComponent';
 import products from '../../data/products'
 
 const HomeScreen = ({ navigation }) => {

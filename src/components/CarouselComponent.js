@@ -1,6 +1,6 @@
 import { View, FlatList, Image, Dimensions, Pressable, StyleSheet, TouchableOpacity } from 'react-native'
 import React, { useState, useRef, useEffect } from 'react'
-import carousel from '../../../data/carousel';
+import carousel from '../data/carousel';
 const { width, height } = Dimensions.get('window')
 
 const CarouselComponent = () => {
